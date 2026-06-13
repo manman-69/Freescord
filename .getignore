@@ -1,0 +1,11 @@
+# Fichiers compilés et exécutables
+*.o
+jeu
+Flood-It
+srv
+clt
+test_list
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
